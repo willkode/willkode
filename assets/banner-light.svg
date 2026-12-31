@@ -47,12 +47,12 @@
 
     <!-- Subtitle -->
     <text x="52" y="164" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
-      <tspan fill="url(#accentGradL)" font-weight="700">GTM Systems</tspan>, AI App Migrations &amp; Local Growth Platforms
+      <tspan fill="url(#accentGradL)" font-weight="700">AI Development</tspan>, App Migrations &amp; Local Growth Platforms
     </text>
 
     <!-- Supporting line -->
     <text x="52" y="196" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
-      Building B2B outbound engines, independent app infrastructure, and automated local CRM stacks.
+      Architecting, building, migrating, and scaling production software for founders &amp; businesses.
     </text>
 
     <!-- Bottom status bar -->
@@ -61,13 +61,13 @@
     <text x="74" y="258.5" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Shipping since 1997</text>
 
     <circle cx="226" cy="254" r="2" fill="#94A3B8"/>
-    <text x="242" y="258.5" fill="#15803D" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">kode-agency.com</text>
+    <text x="242" y="258.5" fill="#0F766E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">kodeagency.us</text>
 
-    <circle cx="386" cy="254" r="2" fill="#94A3B8"/>
-    <text x="402" y="258.5" fill="#4D7C0F" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">appexit.io</text>
+    <circle cx="370" cy="254" r="2" fill="#94A3B8"/>
+    <text x="386" y="258.5" fill="#4D7C0F" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">appexit.io</text>
 
-    <circle cx="504" cy="254" r="2" fill="#94A3B8"/>
-    <text x="520" y="258.5" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">serplyn.com</text>
+    <circle cx="488" cy="254" r="2" fill="#94A3B8"/>
+    <text x="504" y="258.5" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">serplyn.com</text>
 
     <!-- Right Terminal Card -->
     <g transform="translate(780, 46)">
@@ -94,7 +94,7 @@
         <tspan fill="#94A3B8">platform:</tspan> <tspan fill="#FDE68A">"Serplyn"</tspan><tspan fill="#94A3B8">,</tspan>
       </text>
       <text x="36" y="151" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-        <tspan fill="#94A3B8">focus:</tspan> <tspan fill="#E2E8F0">["GTM", "Exit", "CRM"]</tspan><tspan fill="#94A3B8">,</tspan>
+        <tspan fill="#94A3B8">focus:</tspan> <tspan fill="#E2E8F0">["AI Dev", "Exit", "CRM"]</tspan><tspan fill="#94A3B8">,</tspan>
       </text>
       <text x="36" y="174" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
         <tspan fill="#94A3B8">since:</tspan> <tspan fill="#93C5FD">1997</tspan>
