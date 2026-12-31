@@ -1,23 +1,23 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Will Kode — Base44 Expert and Founder of KodeBase">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Will Kode — Founder of Kode Agency, App Exit, and Serplyn">
   <defs>
     <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="0%" stop-color="#FCFAF4"/>
       <stop offset="60%" stop-color="#F8FAFC"/>
       <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
-    <radialGradient id="redGlowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 65) rotate(20) scale(460 220)">
-      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.10"/>
-      <stop offset="60%" stop-color="#DC2626" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#DC2626" stop-opacity="0"/>
+    <radialGradient id="emeraldGlowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(185 65) rotate(20) scale(470 220)">
+      <stop offset="0%" stop-color="#16A34A" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#16A34A" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orangeGlowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 250) rotate(-15) scale(380 200)">
-      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.12"/>
-      <stop offset="65%" stop-color="#DC2626" stop-opacity="0.02"/>
+    <radialGradient id="limeGlowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1035 250) rotate(-15) scale(380 200)">
+      <stop offset="0%" stop-color="#84CC16" stop-opacity="0.12"/>
+      <stop offset="65%" stop-color="#16A34A" stop-opacity="0.02"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accentGradL" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#EA580C"/>
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#65A30D"/>
     </linearGradient>
     <pattern id="dotGridL" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#CBD5E1" fill-opacity="0.6"/>
@@ -31,72 +31,75 @@
     <!-- Base & ambient glows -->
     <rect width="1200" height="300" fill="url(#bgLight)"/>
     <rect width="1200" height="300" fill="url(#dotGridL)"/>
-    <rect width="1200" height="300" fill="url(#redGlowL)"/>
-    <rect width="1200" height="300" fill="url(#orangeGlowL)"/>
+    <rect width="1200" height="300" fill="url(#emeraldGlowL)"/>
+    <rect width="1200" height="300" fill="url(#limeGlowL)"/>
 
     <!-- Top accent hairline -->
     <rect x="0" y="0" width="1200" height="3.5" fill="url(#accentGradL)"/>
 
     <!-- Credential Pill -->
-    <rect x="52" y="40" width="446" height="28" rx="14" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
-    <circle cx="70" cy="54" r="4" fill="#DC2626"/>
-    <text x="84" y="58" fill="#B91C1C" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">BASE44 EXPERT · OG PARTNER · FOUNDING AMBASSADOR</text>
+    <rect x="52" y="40" width="388" height="28" rx="14" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+    <circle cx="70" cy="54" r="4" fill="#16A34A"/>
+    <text x="84" y="58" fill="#166534" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FOUNDER · KODE AGENCY · APP EXIT · SERPLYN</text>
 
     <!-- Main Heading -->
     <text x="52" y="128" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">Will Kode</text>
 
     <!-- Subtitle -->
     <text x="52" y="164" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
-      Founder of <tspan fill="url(#accentGradL)" font-weight="700">KodeBase</tspan> · Full-Stack &amp; AI Systems Builder
+      <tspan fill="url(#accentGradL)" font-weight="700">GTM Systems</tspan>, AI App Migrations &amp; Local Growth Platforms
     </text>
 
     <!-- Supporting line -->
     <text x="52" y="196" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
-      Turning AI prototypes into production software — custom builds, rescues, prompts &amp; agents.
+      Building B2B outbound engines, independent app infrastructure, and automated local CRM stacks.
     </text>
 
     <!-- Bottom status bar -->
     <line x1="52" y1="226" x2="720" y2="226" stroke="#E2E8F0" stroke-width="1"/>
     <circle cx="60" cy="254" r="4.5" fill="#16A34A"/>
-    <text x="74" y="258.5" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Available for new projects</text>
+    <text x="74" y="258.5" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Shipping since 1997</text>
 
-    <circle cx="256" cy="254" r="2" fill="#94A3B8"/>
-    <text x="272" y="258.5" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Shipping since 1997</text>
+    <circle cx="226" cy="254" r="2" fill="#94A3B8"/>
+    <text x="242" y="258.5" fill="#15803D" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">kode-agency.com</text>
 
-    <circle cx="422" cy="254" r="2" fill="#94A3B8"/>
-    <text x="438" y="258.5" fill="#DC2626" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">kodebase.us</text>
+    <circle cx="386" cy="254" r="2" fill="#94A3B8"/>
+    <text x="402" y="258.5" fill="#4D7C0F" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">appexit.io</text>
 
-    <!-- Right Terminal Card (Dark contrast card looks super sharp on light mode) -->
+    <circle cx="504" cy="254" r="2" fill="#94A3B8"/>
+    <text x="520" y="258.5" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600">serplyn.com</text>
+
+    <!-- Right Terminal Card -->
     <g transform="translate(780, 46)">
-      <rect width="368" height="208" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-      <rect width="368" height="34" rx="12" fill="#1E293B" fill-opacity="0.75"/>
-      <rect y="22" width="368" height="12" fill="#1E293B" fill-opacity="0.75"/>
-      <line x1="0" y1="34" x2="368" y2="34" stroke="#334155" stroke-width="1"/>
-      <circle cx="18" cy="17" r="4.5" fill="#EF4444"/>
-      <circle cx="34" cy="17" r="4.5" fill="#FB923C"/>
-      <circle cx="50" cy="17" r="4.5" fill="#4ADE80"/>
-      <text x="184" y="21" text-anchor="middle" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">willkode.profile.ts</text>
+      <rect width="368" height="208" rx="12" fill="#0A0B0D" stroke="#1E293B" stroke-width="1.2"/>
+      <rect width="368" height="34" rx="12" fill="#161B22" fill-opacity="0.85"/>
+      <rect y="22" width="368" height="12" fill="#161B22" fill-opacity="0.85"/>
+      <line x1="0" y1="34" x2="368" y2="34" stroke="#262C36" stroke-width="1"/>
+      <circle cx="18" cy="17" r="4.5" fill="#73E28A"/>
+      <circle cx="34" cy="17" r="4.5" fill="#C4FA34"/>
+      <circle cx="50" cy="17" r="4.5" fill="#64748B"/>
+      <text x="184" y="21" text-anchor="middle" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">willkode.ventures.ts</text>
 
       <!-- Code Lines -->
       <text x="20" y="59" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-        <tspan fill="#F87171">const</tspan> <tspan fill="#F8FAFC">builder</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#94A3B8">{</tspan>
+        <tspan fill="#73E28A">const</tspan> <tspan fill="#F8FAFC">ventures</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#94A3B8">{</tspan>
       </text>
-      <text x="36" y="81" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-        <tspan fill="#94A3B8">brand:</tspan> <tspan fill="#FCA5A5">"KodeBase"</tspan><tspan fill="#94A3B8">,</tspan>
+      <text x="36" y="82" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <tspan fill="#94A3B8">agency:</tspan> <tspan fill="#BBF7D0">"Kode Agency"</tspan><tspan fill="#94A3B8">,</tspan>
       </text>
-      <text x="36" y="103" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-        <tspan fill="#94A3B8">role:</tspan> <tspan fill="#FDBA74">"Base44 OG Partner"</tspan><tspan fill="#94A3B8">,</tspan>
+      <text x="36" y="105" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <tspan fill="#94A3B8">migrations:</tspan> <tspan fill="#C4FA34">"App Exit"</tspan><tspan fill="#94A3B8">,</tspan>
       </text>
-      <text x="36" y="125" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-        <tspan fill="#94A3B8">stack:</tspan> <tspan fill="#E2E8F0">["TS", "React", "AI", "Edge"]</tspan><tspan fill="#94A3B8">,</tspan>
+      <text x="36" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <tspan fill="#94A3B8">platform:</tspan> <tspan fill="#FDE68A">"Serplyn"</tspan><tspan fill="#94A3B8">,</tspan>
       </text>
-      <text x="36" y="147" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-        <tspan fill="#94A3B8">focus:</tspan> <tspan fill="#86EFAC">"Production-Ready Apps"</tspan><tspan fill="#94A3B8">,</tspan>
+      <text x="36" y="151" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <tspan fill="#94A3B8">focus:</tspan> <tspan fill="#E2E8F0">["GTM", "Exit", "CRM"]</tspan><tspan fill="#94A3B8">,</tspan>
       </text>
-      <text x="36" y="169" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-        <tspan fill="#94A3B8">replySLA:</tspan> <tspan fill="#93C5FD">"&lt; 24h"</tspan>
+      <text x="36" y="174" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <tspan fill="#94A3B8">since:</tspan> <tspan fill="#93C5FD">1997</tspan>
       </text>
-      <text x="20" y="191" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+      <text x="20" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
         <tspan fill="#94A3B8">};</tspan>
       </text>
     </g>

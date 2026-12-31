@@ -1,89 +1,77 @@
-<a href="https://kodebase.us">
+<a href="https://kode-agency.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Will Kode — Base44 Expert & Founder of KodeBase" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="Will Kode — Founder of Kode Agency, App Exit, and Serplyn" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://kodebase.us"><img src="https://img.shields.io/badge/KodeBase-kodebase.us-DC2626?style=for-the-badge" alt="KodeBase" /></a>
-  <a href="https://kodebase.us/services/hire-me"><img src="https://img.shields.io/badge/Hire_Me-Custom_Builds-161B22?style=for-the-badge" alt="Hire Me" /></a>
-  <a href="https://kodebase.us/services/kode-sessions"><img src="https://img.shields.io/badge/1--on--1-Kode_Sessions-161B22?style=for-the-badge" alt="Book a Kode Session" /></a>
-  <a href="https://discord.com/invite/cwEv93EwBA"><img src="https://img.shields.io/badge/Discord-Join_Community-161B22?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community" /></a>
+  <a href="https://kode-agency.com"><img src="https://img.shields.io/badge/Kode_Agency-GTM_%26_Outbound-15803D?style=for-the-badge" alt="Kode Agency" /></a>
+  <a href="https://appexit.io"><img src="https://img.shields.io/badge/App_Exit-Own_Your_App-161B22?style=for-the-badge" alt="App Exit" /></a>
+  <a href="https://serplyn.com"><img src="https://img.shields.io/badge/Serplyn-Local_Growth_CRM-161B22?style=for-the-badge" alt="Serplyn" /></a>
 </p>
 
 <br />
 
-Full-stack developer shipping production software since **1997**. I'm the founder of [**KodeBase**](https://kodebase.us) and a **Base44 Expert** — OG Partner (top 3 signups), Founding Ambassador, and Discord & Reddit Moderator. I help founders and teams turn AI-assisted builds into secure, scalable apps that actually ship.
-
-| **28+ Years** | **OG Partner** | **Founding** | **< 24 Hours** |
-| :---: | :---: | :---: | :---: |
-| Production Engineering | Base44 Top 3 Signup | Base44 Ambassador | Client Response Time |
+Full-stack builder, founder, and growth engineer shipping production software since **1997**. I run [**Kode Agency**](https://kode-agency.com), [**App Exit**](https://appexit.io), and [**Serplyn**](https://serplyn.com) — helping founders launch repeatable B2B outbound, take full ownership of AI-built apps, and automate local business growth.
 
 ---
 
-### How I Help Founders & Teams
+### Ventures & Products
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>Custom Builds &amp; MVPs</h4>
-      End-to-end Base44, React, and TypeScript applications engineered for production — clean architecture, Stripe billing, auth, and real operational workflows.<br /><br />
-      <a href="https://kodebase.us/services/hire-me"><strong>Start a project →</strong></a>
+    <td width="33%" valign="top">
+      <h4>Kode Agency</h4>
+      <sub><strong>GTM &amp; B2B Outbound for Founders</strong></sub><br /><br />
+      In 21 days, we build weekly B2B outbound plugged directly into your own tools — target accounts, buying signals, and messaging. You keep the selling.<br /><br />
+      <a href="https://kode-agency.com"><strong>kode-agency.com →</strong></a>
     </td>
-    <td width="50%" valign="top">
-      <h4>Rescue Work &amp; Security Audits</h4>
-      Unblocking stalled AI builds with performance optimization, RLS &amp; RBAC security hardening, architecture cleanup, and pre-launch QA.<br /><br />
-      <a href="https://kodebase.us/services/hire-me"><strong>Request an audit →</strong></a>
+    <td width="33%" valign="top">
+      <h4>App Exit</h4>
+      <sub><strong>You Built Your App. Now Own It.</strong></sub><br /><br />
+      Full migration of AI-built apps (Base44, Lovable, Bolt.new, Replit) — front end, back end, database, and integrations — to your own hosting for a flat $199, plus Bubble &amp; Glide rebuilds.<br /><br />
+      <a href="https://appexit.io"><strong>appexit.io →</strong></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>AI Agents &amp; Prompt Systems</h4>
-      Production prompt engineering, Base44 agent orchestration, retrieval workflows, and internal automation systems built to deliver reliable output.<br /><br />
-      <a href="https://github.com/willkode/Base44-Prompts"><strong>Browse free prompts →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>1-on-1 Kode Sessions</h4>
-      Focused live working sessions to debug tricky issues, review your architecture, and get your app across the finish line fast.<br /><br />
-      <a href="https://kodebase.us/services/kode-sessions"><strong>Book a session →</strong></a>
+    <td width="33%" valign="top">
+      <h4>Serplyn</h4>
+      <sub><strong>Websites, Marketing &amp; CRM</strong></sub><br /><br />
+      AI-powered websites, marketing, CRM, and follow-up automation built to help local businesses and professional services win more customers.<br /><br />
+      <a href="https://serplyn.com"><strong>serplyn.com →</strong></a>
     </td>
   </tr>
 </table>
 
 ---
 
-### Featured Projects
+### Open Repositories & Tools
 
-| Project | What It Does | Stack |
+| Repository | Overview | Focus |
 | :--- | :--- | :--- |
-| [**`kodebase`**](https://github.com/willkode/kodebase) | The [**kodebase.us**](https://kodebase.us) hub — prompt labs, RLS & code quality auditors, agent kits, templates, and builder community. | `React` `TypeScript` `Base44` `Tailwind` |
-| [**`Base44-Prompts`**](https://github.com/willkode/Base44-Prompts) | Free collection of production-ready AI prompts for affiliate systems, billing ops, internal CRMs, support workflows, and QA audits. | `Prompt Engineering` `Markdown` |
-| [**`KodeBase-Desktop-App`**](https://github.com/willkode/KodeBase-Desktop-App) | Desktop companion workspace for Base44, Lovable, Replit, Bolt.new, and v0 builders. | `Desktop` `AI Builders` |
-| [**`M8-Agents-Releases`**](https://github.com/willkode/M8-Agents-Releases) | Signed Windows installers and live update feed for M8 Agents. | `AI Agents` `Windows` |
-| [**`kodeos`**](https://github.com/willkode/kodeos) & [**`kode-agency`**](https://github.com/willkode/kode-agency) | Internal operating system and client-delivery web apps built on Base44. | `JavaScript` `TypeScript` `Base44` |
+| [**`M8-Agents-Releases`**](https://github.com/willkode/M8-Agents-Releases) | Signed Windows installers and release feed for M8 Agents. | `AI Agents` `Windows` |
+| [**`Base44-Prompts`**](https://github.com/willkode/Base44-Prompts) | Free library of production-ready AI prompts for billing ops, affiliate systems, internal CRMs, support workflows, and QA audits. | `Prompt Systems` `Ops` |
+| [**`kode-agency`**](https://github.com/willkode/kode-agency) | Kode Agency web application, service architecture, and client tooling. | `React` `TypeScript` `Tailwind` |
+| [**`Base44-BaaS-Export---Desktop-App`**](https://github.com/willkode/Base44-BaaS-Export---Desktop-App) | Desktop utility for exporting backend-as-a-service data and project assets. | `Migrations` `Desktop` |
 
 ---
 
 ### Core Capabilities
 
-- **AI & Automation:** Base44 Agents · Prompt Engineering · Task Orchestration · Internal AI Tools · MCP
-- **Full-Stack:** TypeScript · JavaScript · React · Tailwind CSS · Node.js · Deno · Python · REST APIs · Stripe
-- **Cloud & Edge:** Cloudflare Workers · D1 / KV / R2 · Serverless Functions · Cron & Webhooks
-- **Infrastructure & Security:** Linux & Windows · IAM / RBAC / RLS · SSL & Firewalls · Backups & Monitoring
+- **GTM & Outbound Systems:** B2B Outbound Architecture · Buying Signals · Account Research · Messaging Pipelines · Conversion Funnels
+- **App Migrations & Full-Stack:** TypeScript · JavaScript · React · Tailwind CSS · Node.js · Deno · Python · REST APIs · Stripe
+- **AI & Automation:** AI Agents · Prompt Engineering · Workflow Orchestration · Local CRM Automation · MCP
+- **Cloud, Edge & Ownership:** Cloudflare Workers (D1 / KV / R2) · Self-Hosted Infrastructure · Auth / IAM / RBAC / RLS · Security & QA
 
 ---
 
 ### Connect
 
 <p>
-  <a href="https://kodebase.us">Website</a> &nbsp;·&nbsp;
-  <a href="https://kodebase.us/portfolio">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@kodebaseofficial">YouTube</a> &nbsp;·&nbsp;
+  <a href="https://kode-agency.com">Kode Agency</a> &nbsp;·&nbsp;
+  <a href="https://appexit.io">App Exit</a> &nbsp;·&nbsp;
+  <a href="https://serplyn.com">Serplyn</a> &nbsp;·&nbsp;
   <a href="https://x.com/iamwillkode">X / Twitter</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/williamburgess86/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.tiktok.com/@kodebase">TikTok</a> &nbsp;·&nbsp;
-  <a href="https://discord.com/invite/cwEv93EwBA">Discord</a> &nbsp;·&nbsp;
   <a href="https://buymeacoffee.com/willkode">Buy Me a Coffee</a>
 </p>
